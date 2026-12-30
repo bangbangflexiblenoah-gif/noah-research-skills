@@ -1,0 +1,4 @@
+interface:
+  display_name: "Energy Model Auditor"
+  short_description: "Check single-bus power balance and storage physics"
+  default_prompt: "Use $energy-model-auditor to audit my local file and explain any limitations."

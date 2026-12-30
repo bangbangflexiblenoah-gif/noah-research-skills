@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK Meter Audit"
+  short_description: "Check GB half-hour coverage across clock changes"
+  default_prompt: "Use $uk-meter-audit to audit my local file and explain any limitations."

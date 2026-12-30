@@ -1,0 +1,16 @@
+[
+  {
+    "id": "synthetic-01",
+    "claim": "The controller reduced peak load.",
+    "title": "Synthetic demand exercise",
+    "source_url": "https://example.invalid/demand",
+    "quote": "did not reduce peak load",
+    "source_text": "In this synthetic example, the controller did not reduce peak load.",
+    "location": "Paragraph 1",
+    "doi": "10.0000/Synthetic.01",
+    "authors": [
+      "Synthetic Group"
+    ],
+    "year": 2025
+  }
+]

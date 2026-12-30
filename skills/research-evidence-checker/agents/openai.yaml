@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Evidence Checker"
+  short_description: "Trace quotes and DOI duplicates in local snapshots"
+  default_prompt: "Use $research-evidence-checker to audit my local file and explain any limitations."
