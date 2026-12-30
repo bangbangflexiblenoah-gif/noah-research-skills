@@ -16,7 +16,7 @@ Nine offline Python tools for energy modelling and research checks. Each folder 
 
 ## Install one skill
 
-The 0.2.0 checkout includes six new tools. Use this revision's source folders or build the ZIPs locally with `python tools/build.py dist`. The [published 0.1.0 release](https://github.com/bangbangflexiblenoah-gif/noah-research-skills/releases/tag/v0.1.0) contains the original three only. Compare each digest with the matching SHA256SUMS.txt. Each ZIP contains a single top-level directory, tests and method notes. Choose a fresh destination.
+Choose a single ZIP from [v0.2.0](https://github.com/bangbangflexiblenoah-gif/noah-research-skills/releases/tag/v0.2.0) or build all nine locally with `python tools/build.py dist`. Verify the file against SHA256SUMS.txt before unpacking it in a fresh folder. Each archive includes its tests, licence, source notes and usage guide. The three original tools keep their v0.1.0 CLI versions.
 
 Windows PowerShell, from a project containing the downloads
 

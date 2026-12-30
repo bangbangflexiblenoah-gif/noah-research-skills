@@ -1,6 +1,6 @@
 # Verification
 
-## 0.2.0 local candidate
+## 0.2.0
 
 Run `python tools/test.py` from the checkout after installing the pinned requirements into a fresh Python 3.12 environment. Each suite is isolated in its own interpreter. On Windows 11, CPython 3.12.16, 178 tests passed (126 additional and 52 existing). There were no skips. Results refer to synthetic cases and implementation checks.
 

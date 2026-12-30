@@ -1,6 +1,6 @@
 # Noah Research Skills · 九个可独立运行的科研工具
 
-本地 0.2.0 版本包含六个新工具与三个原有工具。公开的 [v0.1.0](https://github.com/bangbangflexiblenoah-gif/noah-research-skills/releases/tag/v0.1.0) 只有第一批三个工具。新工具请使用本版本源码或本地压缩包。
+从 [v0.2.0](https://github.com/bangbangflexiblenoah-gif/noah-research-skills/releases/tag/v0.2.0) 选一个工具下载，同页的 SHA256SUMS.txt 用于核对文件。九个 ZIP 分别包含测试、说明、来源和许可证。三个原有工具的命令行仍显示 v0.1.0。
 
 | 中文指南 | 适用问题 |
 | --- | --- |

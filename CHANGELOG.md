@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 · local candidate
+## 0.2.0
 
 - Add six standalone offline audits for annual storage cash flows, rolling forecast intervals, measurement units, one-RC battery parameters, regression entries and carbon ledgers.
 - Ship one passing and one review fixture per new contract, plus English and Chinese instructions, method notes and local regression tests.
