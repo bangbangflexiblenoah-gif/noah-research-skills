@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Units Auditor"
+  short_description: "Check dimensions, scale and standard uncertainties"
+  default_prompt: "Use $scientific-units-auditor to audit my local data and explain the findings, assumptions and limits."

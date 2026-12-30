@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "id": "energy",
+      "value": 2,
+      "unit": "MW",
+      "multiply": [
+        {
+          "value": 30,
+          "unit": "min"
+        }
+      ],
+      "to": "kWh",
+      "reported": 1000
+    },
+    {
+      "id": "wood",
+      "value": 600,
+      "unit": "kg/m^3",
+      "to": "g/cm^3",
+      "reported": 600
+    },
+    {
+      "id": "temperature",
+      "value": 25,
+      "unit": "degC",
+      "to": "K",
+      "reported": 298.15
+    },
+    {
+      "id": "yield",
+      "value": 45,
+      "unit": "MJ",
+      "divide": [
+        {
+          "value": 2.5,
+          "unit": "kg"
+        }
+      ],
+      "to": "kWh/kg",
+      "reported": 5
+    }
+  ]
+}

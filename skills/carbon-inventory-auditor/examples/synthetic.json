@@ -1,0 +1,78 @@
+{
+  "year": 2025,
+  "entity": "Synthetic campus",
+  "functional_unit": {
+    "quantity": 100,
+    "unit": "MWh heat delivered"
+  },
+  "scope2": "both",
+  "factors": [
+    {
+      "id": "gas",
+      "source": "Synthetic factor A",
+      "year": 2025,
+      "scope": 1,
+      "basis": "direct",
+      "per": "kWh",
+      "kg_co2e": 0.2
+    },
+    {
+      "id": "grid",
+      "source": "Synthetic factor B",
+      "year": 2025,
+      "scope": 2,
+      "basis": "location",
+      "per": "kWh",
+      "kg_co2e": 0.3
+    },
+    {
+      "id": "contract",
+      "source": "Synthetic factor C",
+      "year": 2025,
+      "scope": 2,
+      "basis": "market",
+      "per": "MWh",
+      "kg_co2e": 50
+    },
+    {
+      "id": "freight",
+      "source": "Synthetic factor D",
+      "year": 2025,
+      "scope": 3,
+      "basis": "value_chain",
+      "per": "t*km",
+      "kg_co2e": 0.1
+    }
+  ],
+  "activities": [
+    {
+      "id": "heat",
+      "quantity": 2,
+      "unit": "MWh",
+      "factors": [
+        "gas"
+      ]
+    },
+    {
+      "id": "electricity",
+      "quantity": 1000,
+      "unit": "kWh",
+      "factors": [
+        "grid",
+        "contract"
+      ]
+    },
+    {
+      "id": "delivery",
+      "quantity": 200,
+      "unit": "t*km",
+      "factors": [
+        "freight"
+      ]
+    }
+  ],
+  "reported_kg_co2e": {
+    "location": 720,
+    "market": 470
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "coverage": 0.95,
+  "window": 12,
+  "unit": "MW",
+  "forecasts": [
+    {
+      "series": "01",
+      "issued": "2026-03-01T00:00Z",
+      "target": "2026-03-01T01:00Z",
+      "available": "2026-03-01T01:00Z",
+      "point": 10,
+      "actual": 11,
+      "lower": 7,
+      "upper": 13
+    },
+    {
+      "series": "01",
+      "issued": "2026-03-01T01:00Z",
+      "target": "2026-03-01T02:00Z",
+      "available": "2026-03-01T02:00Z",
+      "point": 10,
+      "actual": 12,
+      "lower": 7,
+      "upper": 13
+    },
+    {
+      "series": "01",
+      "issued": "2026-03-01T02:00Z",
+      "target": "2026-03-01T03:00Z",
+      "available": "2026-03-01T03:00Z",
+      "point": 10,
+      "actual": 9,
+      "lower": 7,
+      "upper": 13
+    },
+    {
+      "series": "01",
+      "issued": "2026-03-01T03:00Z",
+      "target": "2026-03-01T04:00Z",
+      "available": "2026-03-01T04:00Z",
+      "point": 10,
+      "actual": 13,
+      "lower": 7,
+      "upper": 13
+    },
+    {
+      "series": "01",
+      "issued": "2026-03-01T04:00Z",
+      "target": "2026-03-01T05:00Z",
+      "available": "2026-03-01T05:00Z",
+      "point": 10,
+      "actual": 8,
+      "lower": 7,
+      "upper": 13
+    },
+    {
+      "series": "01",
+      "issued": "2026-03-01T05:00Z",
+      "target": "2026-03-01T06:00Z",
+      "available": "2026-03-01T06:00Z",
+      "point": 10,
+      "actual": 11,
+      "lower": 7,
+      "upper": 13
+    }
+  ]
+}

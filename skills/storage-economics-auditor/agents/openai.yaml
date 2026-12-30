@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storage Economics Auditor"
+  short_description: "Reconcile annual battery throughput, NPV and IRR"
+  default_prompt: "Use $storage-economics-auditor to audit my local data and explain the findings, assumptions and limits."

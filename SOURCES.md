@@ -21,3 +21,16 @@ Yinuo Huang, 2026. The Python checks, CLI, examples, tests, explanations and rel
 ## Independent implementation
 
 The dispatch tool reads a small CSV contract without a modelling dependency. The meter tool constructs UTC grids from civil dates and traces conflicts to individual rows. The evidence tool keeps the submitted records and separates syntax, literal matching and human judgement. Each folder carries its own copy of the local reporting code. Example inputs are synthetic. No upstream contribution, acceptance, review or endorsement is implied.
+
+## Six additional audits
+
+The six new folders include their own reproducible fixtures, validation rules, tests, method references and a common JSON report contract. Each provenance note lists the scientific sources, the software snapshots that helped frame the questions and the independent work in this package.
+
+- [Storage Economics Auditor](skills/storage-economics-auditor/SOURCES.md)
+- [Forecast Uncertainty Auditor](skills/forecast-uncertainty-auditor/SOURCES.md)
+- [Scientific Units Auditor](skills/scientific-units-auditor/SOURCES.md)
+- [Battery Parameter Auditor](skills/battery-parameter-auditor/SOURCES.md)
+- [Econometrics Result Checker](skills/econometrics-result-checker/SOURCES.md)
+- [Carbon Inventory Auditor](skills/carbon-inventory-auditor/SOURCES.md)
+
+See the [Agent Skills specification](https://agentskills.io/specification) for the portable folder format. NumPy and SciPy are installed separately for circuit and regression calculations. No third-party source snapshots, patches or scientific datasets form part of these packages.

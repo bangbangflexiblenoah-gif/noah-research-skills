@@ -1,0 +1,3 @@
+-r skills/uk-meter-audit/requirements.txt
+-r skills/battery-parameter-auditor/requirements.txt
+-r skills/econometrics-result-checker/requirements.txt

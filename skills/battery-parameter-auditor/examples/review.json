@@ -1,0 +1,147 @@
+{
+  "capacity_ah": 2,
+  "initial_soc": 0.7,
+  "ocv_curve": [
+    [
+      0,
+      3
+    ],
+    [
+      0.5,
+      3.6
+    ],
+    [
+      1,
+      4.2
+    ]
+  ],
+  "holdout": 5,
+  "voltage_tolerance_v": 0.002,
+  "samples": [
+    {
+      "time_s": 0,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 5,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 10,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 15,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 20,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 25,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 30,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 35,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 40,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 45,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 50,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 55,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 60,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 65,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 70,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 75,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 80,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 85,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 90,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 95,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 100,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 105,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 110,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 115,
+      "current_a": 0,
+      "voltage_v": 3.84
+    },
+    {
+      "time_s": 120,
+      "current_a": 0,
+      "voltage_v": 3.84
+    }
+  ]
+}

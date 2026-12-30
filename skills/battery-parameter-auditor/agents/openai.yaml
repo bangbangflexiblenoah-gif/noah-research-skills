@@ -1,0 +1,4 @@
+interface:
+  display_name: "Battery Parameter Auditor"
+  short_description: "Fit a one-RC circuit and flag weak identification"
+  default_prompt: "Use $battery-parameter-auditor to audit my local data and explain the findings, assumptions and limits."

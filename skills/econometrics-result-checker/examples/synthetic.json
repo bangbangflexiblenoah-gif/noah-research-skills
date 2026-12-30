@@ -1,0 +1,21 @@
+{
+  "confidence": 0.95,
+  "estimates": [
+    {
+      "id": "treatment",
+      "coefficient": "0.0012",
+      "se": "0.0004",
+      "df": 1000,
+      "stars": "***",
+      "p": "0.003"
+    },
+    {
+      "id": "intercept",
+      "coefficient": "0.40",
+      "se": "0.20",
+      "df": 2,
+      "stars": "",
+      "p": "0.184"
+    }
+  ]
+}

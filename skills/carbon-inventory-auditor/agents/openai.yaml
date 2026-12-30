@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carbon Inventory Auditor"
+  short_description: "Reconcile activity units and alternative Scope 2 totals"
+  default_prompt: "Use $carbon-inventory-auditor to audit my local data and explain the findings, assumptions and limits."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forecast Uncertainty Auditor"
+  short_description: "Replay forecast intervals using only released outcomes"
+  default_prompt: "Use $forecast-uncertainty-auditor to audit my local data and explain the findings, assumptions and limits."

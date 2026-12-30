@@ -1,0 +1,30 @@
+{
+  "currency": "GBP",
+  "capex": 100,
+  "discount_rate": 0.1,
+  "usable_mwh": 2,
+  "ac_power_mw": 1,
+  "round_trip": 0.8,
+  "years": [
+    {
+      "year": 1,
+      "cycles": 1,
+      "charge_mwh": 2.5,
+      "discharge_mwh": 2,
+      "buy_per_mwh": 20,
+      "sell_per_mwh": 60,
+      "opex": 10,
+      "net_cash": 60
+    },
+    {
+      "year": 2,
+      "cycles": 1,
+      "charge_mwh": 2.5,
+      "discharge_mwh": 2,
+      "buy_per_mwh": 20,
+      "sell_per_mwh": 60,
+      "opex": 10,
+      "net_cash": 60
+    }
+  ]
+}

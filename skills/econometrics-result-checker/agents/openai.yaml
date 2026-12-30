@@ -1,0 +1,4 @@
+interface:
+  display_name: "Econometrics Result Checker"
+  short_description: "Check regression tables with rounding-aware inference"
+  default_prompt: "Use $econometrics-result-checker to audit my local data and explain the findings, assumptions and limits."
